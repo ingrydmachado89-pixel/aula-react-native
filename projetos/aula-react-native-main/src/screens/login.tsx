@@ -1,4 +1,4 @@
-import { ButtonCustomizado } from "@/components/botaoCustomizado";
+import { ButtonCustomizado } from '@/components/botaoCustomizado';
 import { InputCustomizado } from "@/components/inputCustomizado";
 import { useState } from "react";
 import { Text, View } from "react-native";
