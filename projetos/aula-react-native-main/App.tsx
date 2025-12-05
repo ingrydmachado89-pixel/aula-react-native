@@ -1,17 +1,19 @@
-import './global.css';
 import { StatusBar } from 'expo-status-bar';
 
-import { LoginScreen } from '@/screens/login';
+import './global.css';
+
 import { SafeAreaView } from 'react-native-safe-area-context';
+import { LoginScreen } from '@/screens/login';
+import { SomarScreen } from '@/screens/soma';
 
 export default function App() {
   return (
     <>
-      <SafeAreaView className="flex-1">
-        <LoginScreen />
+      <SafeAreaView className="flex-1 ">
+        <SomarScreen />
       </SafeAreaView>
 
       <StatusBar style="auto" />
-    </>
-  );
+      </>
+  )
 }
