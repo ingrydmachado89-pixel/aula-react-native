@@ -3,14 +3,14 @@ import { StatusBar } from 'expo-status-bar';
 import './global.css';
 
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { LoginScreen } from '@/screens/login';
-import { SomarScreen } from '@/screens/soma';
+
+import { ListaScreen } from '@/screens/lista';
 
 export default function App() {
   return (
     <>
-      <SafeAreaView className="flex-1 ">
-        <SomarScreen />
+      <SafeAreaView className="flex-1 mt-5">
+        <ListaScreen/>
       </SafeAreaView>
 
       <StatusBar style="auto" />

@@ -9,7 +9,7 @@ export function InputCustomizado(
 ) {
   return (
     <View 
-      className="border-gray-500 border-2 rounded-2xl w-full"
+      className="border-gray-500 border-2 rounded-2xl w-full py-3 px-2"
     >
       <TextInput
         {...rest}
