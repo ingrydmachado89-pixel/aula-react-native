@@ -4,13 +4,13 @@ import './global.css';
 
 import { SafeAreaView } from 'react-native-safe-area-context';
 
-import { TelaContadorScreen } from '@/screens/telacontador';
+import { TelaMediaScreen } from '@/screens/telamedia';
 
 export default function App() {
   return (
     <>
       <SafeAreaView className="flex-1 mt-5">
-        <TelaContadorScreen/>
+        <TelaMediaScreen/>
       </SafeAreaView>
       <StatusBar style="auto" />
       </>
